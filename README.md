@@ -28,46 +28,7 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
-administration.html
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Administration</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
-<nav class="navbar"><a href="index.html">Home</a><a href="menu.html">Menu</a><a class="active" href="administration.html">Administration</a><a href="contact.html">Contact Us</a></nav>
-<main class="container"><section class="page-heading"><p class="eyebrow">THE PEOPLE BEHIND THE EXPERIENCE</p><h1>Our Administration</h1><p>Meet the team committed to quality, service and hospitality.</p></section>
-<div class="team-grid">
-<article class="team-card"><img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=600&q=80" alt="Restaurant manager"><h3>Arun Kumar</h3><p>General Manager</p></article>
-<article class="team-card"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Operations manager"><h3>Priya Sharma</h3><p>Operations Manager</p></article>
-<article class="team-card"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Head chef"><h3>Rahul Dev</h3><p>Head Chef</p></article>
-<article class="team-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="HR manager"><h3>Ananya Rao</h3><p>HR Manager</p></article>
-<article class="team-card"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Finance manager"><h3>Vikram Singh</h3><p>Finance Manager</p></article>
-<article class="team-card"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=80" alt="Customer relations manager"><h3>Meera Nair</h3><p>Customer Relations Manager</p></article>
-</div></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
-contact.html  
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Contact Us</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
-<nav class="navbar"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="administration.html">Administration</a><a class="active" href="contact.html">Contact Us</a></nav>
-<main class="container"><section class="page-heading"><p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p><h1>Contact Us</h1><p>Visit us, call us or send us an email.</p></section>
-<section class="contact-layout"><div class="contact-panel"><h2>Get in Touch</h2><div class="contact-item"><span>⌖</span><div><h3>Address</h3><p>12, Grand Spice Avenue,<br>Anna Nagar, Chennai, Tamil Nadu 600040, India</p></div></div><div class="contact-item"><span>☎</span><div><h3>Phone</h3><p>+91 98765 43210</p></div></div><div class="contact-item"><span>✉</span><div><h3>Email</h3><p>hello@royalspice.example</p></div></div><div class="contact-item"><span>◷</span><div><h3>Opening Hours</h3><p>Monday – Sunday: 11:00 AM – 10:30 PM</p></div></div></div>
-<div class="contact-note"><h2>Come hungry. Leave happy.</h2><p>Whether you are planning a family lunch, a casual dinner or a special celebration, our team is ready to welcome you.</p><div class="map-placeholder">ROYAL SPICE<br><small>Anna Nagar · Chennai</small></div></div></section></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
-index.html  
-<!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
-<nav class="navbar"><a class="active" href="index.html">Home</a><a href="menu.html">Menu</a><a href="administration.html">Administration</a><a href="contact.html">Contact Us</a></nav>
-<main class="container">
-<section class="hero"><div class="hero-content"><p class="eyebrow">A TASTE OF TRADITION</p><h1>Celebrate Flavours.<br>Share Happiness.</h1><p>Discover authentic Indian recipes, freshly prepared with aromatic spices and the finest ingredients. Make every meal a royal experience.</p><a class="button" href="menu.html">EXPLORE OUR MENU</a></div></section>
-<section class="home-cards">
-<article class="feature-card"><h2>Our Special Menu</h2><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Indian curry"><p>Traditional favourites and chef's specials, prepared fresh every day.</p><a href="menu.html" class="text-link">View all dishes →</a></article>
-<article class="feature-card"><h2>Gather Around</h2><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant dining area"><p>A warm, welcoming place for family dinners, celebrations and friends.</p><a href="contact.html" class="text-link">Plan your visit →</a></article>
-<article class="feature-card"><h2>Meet Our Team</h2><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85" alt="Chef preparing food"><p>Our passionate team brings care, creativity and hospitality to your table.</p><a href="administration.html" class="text-link">Meet the team →</a></article>
-</section>
-<section class="welcome"><h2>Welcome to Royal Spice</h2><p>From comforting classics to celebratory feasts, every plate is made to bring people together. We believe great food begins with quality ingredients, careful preparation and a generous serving of hospitality.</p></section>
-</main>
-<footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer>
-</body></html>
+
 menu.html
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Menu</title><link rel="stylesheet" href="style.css"></head><body>
